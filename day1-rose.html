@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Rose Day</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+
+<body class="rose">
+
+  <div class="card">
+    <h1>HAPPY ROSE DAY 🌹</h1>
+
+    <p class="msg">
+      This rose isn’t just a flower — it’s a feeling.
+      It’s the warmth of being understood without having to explain,
+      the comfort of silence that never feels awkward,
+      and the calm of knowing someone is there.
+      Some connections don’t need grand gestures.
+      They grow quietly, beautifully, and stay.
+    </p>
+
+    <button class="btn-rose" onclick="location.href='day2-question.html'">
+      Go find the next key 🔑 →
+    </button>
+  </div>
+
+<audio id="bgm" src="songs/day7.mp3" preload="auto" loop></audio>
+  <script src="common.js"></script>
+<script>
+  const audio = document.getElementById("bgm");
+
+  function startAudio() {
+    audio.play().catch(() => {});
+    document.removeEventListener("click", startAudio);
+    document.removeEventListener("touchstart", startAudio);
+  }
+
+  document.addEventListener("click", startAudio);
+  document.addEventListener("touchstart", startAudio);
+</script>
+
+</body>
+</html>
